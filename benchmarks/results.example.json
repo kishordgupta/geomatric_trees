@@ -1,0 +1,166 @@
+{
+  "seed": 2026,
+  "query_count": 50,
+  "records": [
+    {
+      "structure": "KDTree",
+      "n": 100,
+      "operation": "build+range_queries",
+      "build_seconds": 0.00024657899996327615,
+      "query_seconds_total": 0.00020065699999349818,
+      "query_count": 50,
+      "avg_query_microseconds": 4.0131399998699635,
+      "reported_items": 40
+    },
+    {
+      "structure": "RangeTree2D",
+      "n": 100,
+      "operation": "build+range_queries",
+      "build_seconds": 0.0002629549999824121,
+      "query_seconds_total": 0.0003697109999620807,
+      "query_count": 50,
+      "avg_query_microseconds": 7.3942199992416136,
+      "reported_items": 40
+    },
+    {
+      "structure": "QuadTree",
+      "n": 100,
+      "operation": "build+range_queries",
+      "build_seconds": 0.00028515400003925606,
+      "query_seconds_total": 0.00028719100004082065,
+      "query_count": 50,
+      "avg_query_microseconds": 5.743820000816413,
+      "reported_items": 40
+    },
+    {
+      "structure": "PrioritySearchTree",
+      "n": 100,
+      "operation": "build+range_queries",
+      "build_seconds": 0.00017046600004277934,
+      "query_seconds_total": 0.00012440900002275157,
+      "query_count": 50,
+      "avg_query_microseconds": 2.4881800004550314,
+      "reported_items": 280
+    },
+    {
+      "structure": "IntervalTree",
+      "n": 100,
+      "operation": "build+stabbing_queries",
+      "build_seconds": 0.00014625000000023647,
+      "query_seconds_total": 7.86300000186202e-05,
+      "query_count": 50,
+      "avg_query_microseconds": 1.5726000003724039,
+      "reported_items": 366
+    },
+    {
+      "structure": "SegmentTree",
+      "n": 100,
+      "operation": "build+stabbing_queries",
+      "build_seconds": 0.0005968240000129299,
+      "query_seconds_total": 8.512200002996906e-05,
+      "query_count": 50,
+      "avg_query_microseconds": 1.7024400005993812,
+      "reported_items": 366
+    },
+    {
+      "structure": "TrapezoidalMap",
+      "n": 100,
+      "operation": "build+point_location_queries",
+      "build_seconds": 0.004281751999997141,
+      "query_seconds_total": 0.0008564860000319641,
+      "query_count": 50,
+      "avg_query_microseconds": 17.12972000063928,
+      "reported_items": 50
+    },
+    {
+      "structure": "DCEL",
+      "n": 100,
+      "operation": "build+validate+area",
+      "build_seconds": 0.00010178599995924742,
+      "query_seconds_total": 7.31139999743391e-05,
+      "query_count": 1,
+      "avg_query_microseconds": 73.1139999743391,
+      "reported_items": 200
+    },
+    {
+      "structure": "KDTree",
+      "n": 500,
+      "operation": "build+range_queries",
+      "build_seconds": 0.0013242569999647458,
+      "query_seconds_total": 0.00042832899998757057,
+      "query_count": 50,
+      "avg_query_microseconds": 8.566579999751411,
+      "reported_items": 267
+    },
+    {
+      "structure": "RangeTree2D",
+      "n": 500,
+      "operation": "build+range_queries",
+      "build_seconds": 0.0031582119999598035,
+      "query_seconds_total": 0.0003997050000066338,
+      "query_count": 50,
+      "avg_query_microseconds": 7.9941000001326765,
+      "reported_items": 267
+    },
+    {
+      "structure": "QuadTree",
+      "n": 500,
+      "operation": "build+range_queries",
+      "build_seconds": 0.0016890530000068793,
+      "query_seconds_total": 0.0005581400000096437,
+      "query_count": 50,
+      "avg_query_microseconds": 11.162800000192874,
+      "reported_items": 267
+    },
+    {
+      "structure": "PrioritySearchTree",
+      "n": 500,
+      "operation": "build+range_queries",
+      "build_seconds": 0.0008751299999971707,
+      "query_seconds_total": 0.00034609799996587753,
+      "query_count": 50,
+      "avg_query_microseconds": 6.921959999317551,
+      "reported_items": 1232
+    },
+    {
+      "structure": "IntervalTree",
+      "n": 500,
+      "operation": "build+stabbing_queries",
+      "build_seconds": 0.0005809740000017882,
+      "query_seconds_total": 0.00012070100001437822,
+      "query_count": 50,
+      "avg_query_microseconds": 2.4140200002875645,
+      "reported_items": 1510
+    },
+    {
+      "structure": "SegmentTree",
+      "n": 500,
+      "operation": "build+stabbing_queries",
+      "build_seconds": 0.0036201689999870723,
+      "query_seconds_total": 9.498100001792409e-05,
+      "query_count": 50,
+      "avg_query_microseconds": 1.8996200003584818,
+      "reported_items": 1510
+    },
+    {
+      "structure": "TrapezoidalMap",
+      "n": 500,
+      "operation": "build+point_location_queries",
+      "build_seconds": 0.10853954500004193,
+      "query_seconds_total": 0.003865389999987201,
+      "query_count": 50,
+      "avg_query_microseconds": 77.30779999974402,
+      "reported_items": 50
+    },
+    {
+      "structure": "DCEL",
+      "n": 500,
+      "operation": "build+validate+area",
+      "build_seconds": 0.00046826499999497173,
+      "query_seconds_total": 0.0003079589999970267,
+      "query_count": 1,
+      "avg_query_microseconds": 307.9589999970267,
+      "reported_items": 1000
+    }
+  ]
+}
